@@ -1,0 +1,11 @@
+apiVersion: food.example.com/v1alpha1
+kind: Pizza
+metadata:
+  name: margherita
+  namespace: default
+spec:
+  toppings:
+    - cheese
+    - tomato
+  size: medium
+  replicas: 3
